@@ -2,7 +2,7 @@
 
 > **Spec / Blueprint** ê¢â¬â fonte êÂºnica de verdade para o build.
 > **Data:** 2026-06-14 êÂ· **Formato:** ARCKHê AI (skill `formato-curso`) êÂ· **Idioma:** PT-BR
-> **Repo:** `linnoff88-dev/aiestrategia` ê¢â â `https://linnoff88-dev.github.io/ êÂ· **Portal:** ARCKHê AI
+> **Repo:** `linnoff88-dev/aiestrategia` ê¢â â `https://linnoff88-dev.github.io/arckhe-aiestrategia/ êÂ· **Portal:** ARCKHê AI
 
 ---
 
@@ -245,7 +245,7 @@ recursos/
 
 1. **Git:** `git init` em `/home/nmaldaner/projetos/aiestrategia`, `.gitignore` (ignora `_reference/`, `docs/fontes/`, `venv`), commits incrementais.
 2. **Repo remoto:** criar `linnoff88-dev/aiestrategia` (pêÂºblico) via `gh`, push `main`.
-3. **GitHub Pages:** habilitar Pages na branch `main` (root). Adicionar `.nojekyll`. URL `https://linnoff88-dev.github.io/
+3. **GitHub Pages:** habilitar Pages na branch `main` (root). Adicionar `.nojekyll`. URL `https://linnoff88-dev.github.io/arckhe-aiestrategia/
 4. **Portal ARCKHê AI** (`/home/nmaldaner/projetos/portal`):
    - `src/data/courses.ts` ê¢â â `platformsData` (ordem alfabêÂ©tica, id = max+1): title "FêÂ¡brica de EstratêÂ©gia de IA ê¢â¬â Vire Consultor de IA", icon ê°Å¸ÂÂ­, tags ['IA','Consultoria','Claude Code','EstratêÂ©gia'], url Pages.
    - `updatesData` (topo): `{ date:'2026-06-14', title:'ê¢â¬Â¦', type:'novo', url:ê¢â¬Â¦ }`.
