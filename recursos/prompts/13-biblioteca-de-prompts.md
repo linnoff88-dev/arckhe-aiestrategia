@@ -20,31 +20,31 @@ PT-BR, otimizados para as ferramentas de IA aprovadas.
 
 ## Seções obrigatórias
 
-### 1. Introduçêo
+### 1. Introdução
 Propósito, como usar (achar categoria → copiar → trocar [placeholders] → revisar
 a saída) e boas práticas (ser específico, dar exemplos, iterar, sempre revisar).
 
 ### 2. Prompts de Vendas & Marketing
-Qualificaçêo de leads, personalizaçêo de e-mail, análise de concorrência —
+Qualificação de leads, personalização de e-mail, análise de concorrência —
 cada um como bloco de prompt pronto com [placeholders].
 
 ### 3. Prompts de Atendimento
-Geraçêo de resposta, resumo para escalonamento.
+Geração de resposta, resumo para escalonamento.
 
 ### 4. Prompts de Operações
-Documentaçêo de processo (POP/SOP), resumo de reuniêo.
+Documentação de processo (POP/SOP), resumo de reunião.
 
 ### 5. Prompts de Financeiro
 Narrativa de relatório, análise de despesas.
 
 ### 6. Prompts de RH
-Melhoria de descriçêo de vaga, geraçêo de perguntas de entrevista.
+Melhoria de descrição de vaga, geração de perguntas de entrevista.
 
 ### 7. Prompts de Engenharia/TI
-Revisêo de código, geraçêo de documentaçêo.
+Revisão de código, geração de documentação.
 
 ### 8. Prompts de Produtividade Geral
-Redaçêo de e-mail, resumo de pesquisa/artigo.
+Redação de e-mail, resumo de pesquisa/artigo.
 
 ### 9. Dicas de prompt engineering
 Como melhorar prompts (ser específico, usar exemplos, iterar, encadear) e erros
@@ -55,7 +55,7 @@ Bloco com: contexto, input, requisitos, formato de saída, notas.
 
 ## Formato de saída
 - Prompts prontos para copiar e colar, com [placeholders] claros.
-- Organizados por área/funçêo; com dicas de uso; customizáveis.
+- Organizados por área/função; com dicas de uso; customizáveis.
 ```
 
 ## Saída esperada
