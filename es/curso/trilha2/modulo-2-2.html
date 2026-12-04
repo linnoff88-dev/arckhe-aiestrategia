@@ -2,14 +2,13 @@
 
 <html class="dark" lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MêÂ³dulo 2.2 êÂ· RAG perezoso | FêÂ¡brica de Estrategia de IA</title>
+<title>Módulo 2.2 · RAG perezoso | Fábrica de Estrategia de IA</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
     } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
@@ -45,8 +44,8 @@
     html:not(.dark) .text-purple-400 { color: #7c3aed; }
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
-    html:not(.dark) .text-amber-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
+    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) .text-teal-400 { color: #0d9488; }
     html:not(.dark) .hover\:text-teal-400:hover { color: #0d9488; }
@@ -56,68 +55,39 @@
     html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,0.25); }
     /* Light mode - remove gradientes + especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-primary { color: #a16207; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,0.22); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
     /* Dark - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-aiestrategia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aiestrategia/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aiestrategia/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+  </style>
+<link href="https://inematds.github.io/aiestrategia/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/aiestrategia/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/aiestrategia/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAV -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸ÂÂ­</span>
-<span class="font-bold text-lg hidden sm:inline">FêÂ¡brica de Estrategia de IA</span>
+<span class="text-2xl">🏭</span>
+<span class="font-bold text-lg hidden sm:inline">Fábrica de Estrategia de IA</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-aiestrategia" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">SêÂ­ntesis</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Síntesis</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills y agentes</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">La FêÂ¡brica</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">La Fábrica</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Consultor</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -132,20 +102,20 @@
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta 2</a><span>/</span>
-<span class="text-blue-400">MêÂ³dulo 2.2</span>
+<span class="text-blue-400">Módulo 2.2</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÅê¯Â¸Â RAG perezoso: PDF gigante ê¢â â cheat sheet</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Los playbooks de McKinsey, BCG y KPMG tienen entre 28 y 46 pêÂ¡ginas: superan cualquier contexto y estêÂ¡n llenos de buzzwords. La soluciêÂ³n es sencilla y perezosa: dividirlos en bloques, sintetizar cada uno y armar un cheat sheet de una pêÂ¡gina.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🗜️ RAG perezoso: PDF gigante → cheat sheet</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Los playbooks de McKinsey, BCG y KPMG tienen entre 28 y 46 páginas: superan cualquier contexto y están llenos de buzzwords. La solución es sencilla y perezosa: dividirlos en bloques, sintetizar cada uno y armar un cheat sheet de una página.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~40</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Interm.</div><div class="text-xs text-neutral-400">Nivel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">TêÂ©cnico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Técnico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 </div>
 </header>
@@ -154,33 +124,33 @@
 <section class="mb-16" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÅ¡ El problema del contexto</h2>
+<h2 class="text-2xl font-bold">📚 El problema del contexto</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Quieres el conocimiento de êÂ©lite que estêÂ¡ en esos PDFs. Pero poner un documento de <strong class="text-blue-400">46 pêÂ¡ginas</strong> completo en Claude Code supera el lêÂ­mite de contexto, y lo peor: llena la ventana de resêÂºmenes, agradecimientos y buzzwords. Necesitas el <em>valioso</em>, no del <em>volumen</em>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Quieres el conocimiento de élite que está en esos PDFs. Pero poner un documento de <strong class="text-blue-400">46 páginas</strong> completo en Claude Code supera el límite de contexto, y lo peor: llena la ventana de resúmenes, agradecimientos y buzzwords. Necesitas el <em>valioso</em>, no del <em>volumen</em>.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Poner el PDF entero</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Poner el PDF entero</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Supera el lêÂ­mite de tokens</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Consume contexto costoso con basura</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Diluir la seêÂ±al entre el ruido</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Respuesta genêÂ©rica y superficial</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Supera el límite de tokens</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Consume contexto costoso con basura</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Diluir la señal entre el ruido</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Respuesta genérica y superficial</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Destilar antes de usar</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Destilar antes de usar</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Cabe holgadamente en el contexto</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Solo frameworks, nêÂºmeros e insights</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>SeêÂ±al pura, alta densidad</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Reutilizable en cualquier proyecto</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Cabe holgadamente en el contexto</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Solo frameworks, números e insights</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Señal pura, alta densidad</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Reutilizable en cualquier proyecto</span></li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">28-46 pêÂ¡g.</div><p class="text-xs text-neutral-400">PDF enormes</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">LêÂ­mite</div><p class="text-xs text-neutral-400">de contexto</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">SeêÂ±al vs. ruido</div><p class="text-xs text-neutral-400">valor vs. volumen</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">28-46 pág.</div><p class="text-xs text-neutral-400">PDF enormes</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Límite</div><p class="text-xs text-neutral-400">de contexto</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Señal vs. ruido</div><p class="text-xs text-neutral-400">valor vs. volumen</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Densidad</div><p class="text-xs text-neutral-400">lo que importa</p></div>
 </div>
 </section>
@@ -188,9 +158,9 @@
 <section class="mb-16" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê¢Åâê¯Â¸Â DivisiêÂ³n en bloques de ~10k tokens</h2>
+<h2 class="text-2xl font-bold">✂️ División en bloques de ~10k tokens</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">La idea central del RAG perezoso: en vez de procesarlo todo de una vez, têÂº <strong class="text-blue-400">porciêÂ³n</strong>. Extrae el texto del PDF, cuenta los tokens y lo divide en bloques de ~10.000 tokens. Cada bloque cabe holgadamente en una llamada a la API.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">La idea central del RAG perezoso: en vez de procesarlo todo de una vez, tú <strong class="text-blue-400">porción</strong>. Extrae el texto del PDF, cuenta los tokens y lo divide en bloques de ~10.000 tokens. Cada bloque cabe holgadamente en una llamada a la API.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Un PDF grande se extrae a texto, se cuenta en tokens y se divide en tres bloques de diez mil tokens" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -203,29 +173,29 @@
 <rect fill="#0e1622" height="110" rx="10" stroke="#60a5fa" stroke-width="2" width="120" x="44" y="64"></rect>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="104" y="124">PDF</text>
 <!-- extrair -->
-<path d="M168,118 L240,118" fill="none" opacity="0.7" stroke="#697B93" stroke-dasharray="7 7" stroke-width="2"></path>
+<path d="M168,118 L240,118" fill="none" opacity="0.7" stroke="#38bdf8" stroke-dasharray="7 7" stroke-width="2"></path>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="204" y="106">extraer</text>
 <!-- texto + token count -->
-<rect fill="#0e1b26" height="90" rx="10" stroke="#697B93" stroke-width="2" width="150" x="244" y="74"></rect>
+<rect fill="#0e1b26" height="90" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="244" y="74"></rect>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="319" y="115">texto sin procesar</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="319" y="135">cuenta tokens</text>
 <!-- chunk -->
-<path d="M398,118 L470,118" fill="none" opacity="0.7" stroke="#697B93" stroke-dasharray="7 7" stroke-width="2"></path>
+<path d="M398,118 L470,118" fill="none" opacity="0.7" stroke="#38bdf8" stroke-dasharray="7 7" stroke-width="2"></path>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="434" y="106">recorta</text>
 <!-- blocos -->
 <g font-family="Inter,sans-serif" font-size="12" font-weight="600">
-<g filter="url(#m22-glow)"><rect fill="#0e1622" height="34" rx="8" stroke="url(#m22-grad)" stroke-width="2" width="200" x="476" y="58"></rect><text fill="#93c5fd" text-anchor="middle" x="576" y="80">bloque 1 êÂ· ~10k tk</text></g>
-<g filter="url(#m22-glow)"><rect fill="#0e1622" height="34" rx="8" stroke="url(#m22-grad)" stroke-width="2" width="200" x="476" y="100"></rect><text fill="#93c5fd" text-anchor="middle" x="576" y="122">bloque 2 êÂ· ~10k tk</text></g>
-<g filter="url(#m22-glow)"><rect fill="#0e1622" height="34" rx="8" stroke="url(#m22-grad)" stroke-width="2" width="200" x="476" y="142"></rect><text fill="#93c5fd" text-anchor="middle" x="576" y="164">bloque 3 êÂ· resto</text></g>
+<g filter="url(#m22-glow)"><rect fill="#0e1622" height="34" rx="8" stroke="url(#m22-grad)" stroke-width="2" width="200" x="476" y="58"></rect><text fill="#93c5fd" text-anchor="middle" x="576" y="80">bloque 1 · ~10k tk</text></g>
+<g filter="url(#m22-glow)"><rect fill="#0e1622" height="34" rx="8" stroke="url(#m22-grad)" stroke-width="2" width="200" x="476" y="100"></rect><text fill="#93c5fd" text-anchor="middle" x="576" y="122">bloque 2 · ~10k tk</text></g>
+<g filter="url(#m22-glow)"><rect fill="#0e1622" height="34" rx="8" stroke="url(#m22-grad)" stroke-width="2" width="200" x="476" y="142"></rect><text fill="#93c5fd" text-anchor="middle" x="576" y="164">bloque 3 · resto</text></g>
 </g>
 <!-- nota -->
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="100">cada bloque se convierte</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="120">1 llamada a la API</text>
-<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="148">procesado en paralelo ê¢â â</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="148">procesado en paralelo →</text>
 </svg>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-<p class="text-xs text-neutral-500 mb-2 font-mono">// el concepto de chunking ê¢â¬â dividir por tokens</p>
+<p class="text-xs text-neutral-500 mb-2 font-mono">// el concepto de chunking — dividir por tokens</p>
 <pre class="font-mono text-sm text-neutral-300 whitespace-pre-wrap leading-relaxed">CHUNK_SIZE = 10_000   # tokens por bloco
 
 texto  = extrair_texto_do_pdf("bcg-guide.pdf")   # via PyMuPDF
@@ -236,7 +206,7 @@ for i in range(0, len(tokens), CHUNK_SIZE):
     pedaco = tokens[i : i + CHUNK_SIZE]
     blocos.append(tokenizer.decode(pedaco))
 
-# 1 PDF de 46 pêÂ¡gs ê¢â°Ë 3-4 blocos ê¢â â cabem na API um a um</pre>
+# 1 PDF de 46 págs ≈ 3-4 blocos → cabem na API um a um</pre>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">10k tokens</div><p class="text-xs text-neutral-400">por bloque</p></div>
@@ -249,42 +219,42 @@ for i in range(0, len(tokens), CHUNK_SIZE):
 <section class="mb-16" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Âª El prompt de sêÂ­ntesis</h2>
+<h2 class="text-2xl font-bold">🧪 El prompt de síntesis</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Es aquêÂ­ donde reside la calidad de la cheat sheet. El prompt le indica al modelo que extraiga <strong class="text-blue-400">solo lo que vale</strong> ê¢â¬â frameworks, estadêÂ­sticas, insights, citas, têÂ©rminos ê¢â¬â preservando las cifras y eliminando las buzzwords. El bloque sin valor recibe la marca <code>[MINIMAL_CONTENT]</code> y se descarta despuêÂ©s.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Es aquí donde reside la calidad de la cheat sheet. El prompt le indica al modelo que extraiga <strong class="text-blue-400">solo lo que vale</strong> — frameworks, estadísticas, insights, citas, términos — preservando las cifras y eliminando las buzzwords. El bloque sin valor recibe la marca <code>[MINIMAL_CONTENT]</code> y se descarta después.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-<p class="text-xs text-neutral-500 mb-2 font-mono">// estructura real del prompt de sêÂ­ntesis (pdf_to_cheatsheet.py)</p>
-<pre class="font-mono text-sm text-neutral-300 whitespace-pre-wrap leading-relaxed">VocêÂª êÂ© um consultor criando um cheat sheet a partir
+<p class="text-xs text-neutral-500 mb-2 font-mono">// estructura real del prompt de síntesis (pdf_to_cheatsheet.py)</p>
+<pre class="font-mono text-sm text-neutral-300 whitespace-pre-wrap leading-relaxed">Você é um consultor criando um cheat sheet a partir
 deste documento. Extraia o conhecimento mais valioso:
 
-## Conceitos &amp; Frameworks   ê¢â â liste cada um em 1-2 frases
-## EstatêÂ­sticas crêÂ­ticas     ê¢â â preserve nêÂºmeros e fontes
-## Insights acionêÂ¡veis       ê¢â â o que dêÂ¡ para implementar
-## CitaêÂ§êÂµes notêÂ¡veis         ê¢â â 2-3 frases de impacto
-## Terminologia              ê¢â â defina termos e siglas
+## Conceitos &amp; Frameworks   → liste cada um em 1-2 frases
+## Estatísticas críticas     → preserve números e fontes
+## Insights acionáveis       → o que dá para implementar
+## Citações notáveis         → 2-3 frases de impacto
+## Terminologia              → defina termos e siglas
 
-Regras: seja conciso, NêÆO generalize nêÂºmeros, use bullets,
-negrito no termo na 1êÂª vez. Se o bloco for sêÂ³ sumêÂ¡rio/
-referêÂªncias, responda: [MINIMAL_CONTENT: ...]</pre>
+Regras: seja conciso, NÃO generalize números, use bullets,
+negrito no termo na 1ª vez. Se o bloco for só sumário/
+referências, responda: [MINIMAL_CONTENT: ...]</pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> El detalle que marca la diferencia</h3>
-<p class="text-neutral-300 text-sm">La regla <strong>"NO generalices las cifras"</strong> es lo que separa una cheat sheet êÂºtil de un resumen vacêÂ­o. êÂ«La IA aumenta la productividadêÂ» no vale nada; <strong>"40% de aumento de productividad (Google Cloud, 2025)"</strong> es municiêÂ³n para tu entregable.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> El detalle que marca la diferencia</h3>
+<p class="text-neutral-300 text-sm">La regla <strong>"NO generalices las cifras"</strong> es lo que separa una cheat sheet útil de un resumen vacío. «La IA aumenta la productividad» no vale nada; <strong>"40% de aumento de productividad (Google Cloud, 2025)"</strong> es munición para tu entregable.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">5 secciones</div><p class="text-xs text-neutral-400">extracciêÂ³n fija</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Conserva n.êÂº</div><p class="text-xs text-neutral-400">no generaliza</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">5 secciones</div><p class="text-xs text-neutral-400">extracción fija</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Conserva n.º</div><p class="text-xs text-neutral-400">no generaliza</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Elimina la jerga</div><p class="text-xs text-neutral-400">solo lo valioso</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">[MINIMAL]</div><p class="text-xs text-neutral-400">marca el vacêÂ­o</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">[MINIMAL]</div><p class="text-xs text-neutral-400">marca el vacío</p></div>
 </div>
 </section>
 <!-- SECAO 4 -->
 <section class="mb-16" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê¢ÅÂ¨ Gemini 2.5 Flash: barato y con contexto enorme</h2>
+<h2 class="text-2xl font-bold">✨ Gemini 2.5 Flash: barato y con contexto enorme</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">El modelo que hace la sêÂ­ntesis. Una elecciêÂ³n deliberada: contexto enorme, precio bajêÂ­simo. Es lo que permite destilar una biblioteca entera de PDFs por centavos, con <strong class="text-blue-400">reintento exponencial</strong> y un retraso entre llamadas para respetar el rate limit.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">El modelo que hace la síntesis. Una elección deliberada: contexto enorme, precio bajísimo. Es lo que permite destilar una biblioteca entera de PDFs por centavos, con <strong class="text-blue-400">reintento exponencial</strong> y un retraso entre llamadas para respetar el rate limit.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
@@ -292,7 +262,7 @@ referêÂªncias, responda: [MINIMAL_CONTENT: ...]</pre>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-2">Costo bajêÂ­simo</h4><p class="text-neutral-300 text-sm">Toda la biblioteca de guêÂ­as cuesta unos centavos. Es el mismo modelo que redacta los entregables en la FêÂ¡brica.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-2">Costo bajísimo</h4><p class="text-neutral-300 text-sm">Toda la biblioteca de guías cuesta unos centavos. Es el mismo modelo que redacta los entregables en la Fábrica.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
@@ -300,8 +270,8 @@ referêÂªncias, responda: [MINIMAL_CONTENT: ...]</pre>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico</h3>
-<p class="text-neutral-300 text-sm">Este fue un error real durante la construcciêÂ³n (en el video, fallêÂ³ el chunking de Gemini en un archivo). Construir en pêÂºblico es mostrar el desorden: cuando haya un error de API, solo tienes que pedirle a Claude Code que vuelva a ejecutarlo; la reanudaciêÂ³n continêÂºa desde donde se quedêÂ³.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Consejo práctico</h3>
+<p class="text-neutral-300 text-sm">Este fue un error real durante la construcción (en el video, falló el chunking de Gemini en un archivo). Construir en público es mostrar el desorden: cuando haya un error de API, solo tienes que pedirle a Claude Code que vuelva a ejecutarlo; la reanudación continúa desde donde se quedó.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">2.5 Flash</div><p class="text-xs text-neutral-400">el modelo</p></div>
@@ -314,9 +284,9 @@ referêÂªncias, responda: [MINIMAL_CONTENT: ...]</pre>
 <section class="mb-16" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â© Crear la cheat sheet</h2>
+<h2 class="text-2xl font-bold">🧩 Crear la cheat sheet</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Con los bloques sintetizados, têÂº <strong class="text-blue-400">reconstruye</strong>: reêÂºne en el orden correcto, descarta los marcados como vacêÂ­os y genera un êÂºnico Markdown, con encabezado (fuente, fecha), secciones numeradas y un pie de pêÂ¡gina que diga êÂ«verifica en el originalêÂ».</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Con los bloques sintetizados, tú <strong class="text-blue-400">reconstruye</strong>: reúne en el orden correcto, descarta los marcados como vacíos y genera un único Markdown, con encabezado (fuente, fecha), secciones numeradas y un pie de página que diga «verifica en el original».</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
 <p class="text-xs text-neutral-500 mb-2 font-mono">// reensamblaje de los bloques en una cheat sheet final</p>
 <pre class="font-mono text-sm text-neutral-300 whitespace-pre-wrap leading-relaxed">cheat = cabecalho(fonte="bcg-guide.pdf", data=hoje)
@@ -324,59 +294,59 @@ referêÂªncias, responda: [MINIMAL_CONTENT: ...]</pre>
 for i, bloco in ordenar_por_indice(blocos_sintetizados):
     if "[MINIMAL_CONTENT" in bloco and tamanho_util(bloco) &lt; 500:
         continue                      # descarta o vazio
-    cheat += f"## SeêÂ§êÂ£o {i+1}\n\n{bloco}\n"
+    cheat += f"## Seção {i+1}\n\n{bloco}\n"
 
 cheat += rodape("verifique no documento original")
-salvar("bcg-guide_TLDR.md", cheat)    # 1 pêÂ¡gina, pronto</pre>
+salvar("bcg-guide_TLDR.md", cheat)    # 1 página, pronto</pre>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Cheat sheet bien armado</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Cheat sheet bien armado</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Bloques en el orden original</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>VacêÂ­os descartados</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Encabezado con fuente y fecha</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Pie de pêÂ¡gina que solicita verificaciêÂ³n</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Bloques en el orden original</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Vacíos descartados</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Encabezado con fuente y fecha</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Pie de página que solicita verificación</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Cheat sheet mal armado</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Cheat sheet mal armado</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Bloques fuera de orden</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Resumen y agradecimientos en medio</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Sin rastro de la fuente</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Tratado como una verdad absoluta</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Bloques fuera de orden</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Resumen y agradecimientos en medio</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Sin rastro de la fuente</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Tratado como una verdad absoluta</span></li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Ordenar</div><p class="text-xs text-neutral-400">por êÂ­ndice</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Descartar</div><p class="text-xs text-neutral-400">los vacêÂ­os</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Ordenar</div><p class="text-xs text-neutral-400">por índice</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Descartar</div><p class="text-xs text-neutral-400">los vacíos</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">Encabezado</div><p class="text-xs text-neutral-400">fuente + fecha</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">1 pêÂ¡gina</div><p class="text-xs text-neutral-400">Markdown final</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">1 página</div><p class="text-xs text-neutral-400">Markdown final</p></div>
 </div>
 </section>
 <!-- SECAO 6 -->
 <section class="mb-16" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê°Å¸ÂÂ <code>pdf_to_cheatsheet.py</code> en la prêÂ¡ctica</h2>
+<h2 class="text-2xl font-bold">🐍 <code>pdf_to_cheatsheet.py</code> en la práctica</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">No escribes nada de esto a mano: el script ya existe. Lee una carpeta de PDFs y guarda el progreso en <code>progress.json</code>, omite los bloques ya hechos y acepta flags êÂºtiles. Solo tienes que pedirle a Claude Code que lo ejecute.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">No escribes nada de esto a mano: el script ya existe. Lee una carpeta de PDFs y guarda el progreso en <code>progress.json</code>, omite los bloques ya hechos y acepta flags útiles. Solo tienes que pedirle a Claude Code que lo ejecute.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
 <p class="text-xs text-neutral-500 mb-2 font-mono">// lo que escribes en Claude Code</p>
-<pre class="font-mono text-sm text-neutral-300 whitespace-pre-wrap leading-relaxed"># dêÂ¡ uma olhada sem gastar API (sêÂ³ conta os blocos)
+<pre class="font-mono text-sm text-neutral-300 whitespace-pre-wrap leading-relaxed"># dá uma olhada sem gastar API (só conta os blocos)
 python pdf_to_cheatsheet.py --dry-run
 
-# processa sêÂ³ um arquivo
+# processa só um arquivo
 python pdf_to_cheatsheet.py --single-pdf "bcg-guide.pdf"
 
 # se o contexto encher ou a API falhar, rode de novo:
 # ele retoma pelos blocos que faltam (progress.json)</pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Por quêÂ© importa la reanudaciêÂ³n</h3>
-<p class="text-neutral-300 text-sm">O <code>ProgressTracker</code> guarda cada bloque completado. Si el proceso falla en el bloque 7 de 10, al ejecutarlo de nuevo salta los 6 primeros y continêÂºa. TêÂº <strong>no paga dos veces</strong> por el mismo bloque ê¢â¬â ahorro que se acumula en una biblioteca grande.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por qué importa la reanudación</h3>
+<p class="text-neutral-300 text-sm">O <code>ProgressTracker</code> guarda cada bloque completado. Si el proceso falla en el bloque 7 de 10, al ejecutarlo de nuevo salta los 6 primeros y continúa. Tú <strong>no paga dos veces</strong> por el mismo bloque — ahorro que se acumula en una biblioteca grande.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-semibold text-sm mb-1">--dry-run</div><p class="text-xs text-neutral-400">sin gastar en API</p></div>
@@ -388,37 +358,37 @@ python pdf_to_cheatsheet.py --single-pdf "bcg-guide.pdf"
 <!-- RESUMO + MISSAO -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê¢Åâ¦</span> Resumen del mêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">✅</span> Resumen del módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">El PDF completo excede el contexto</strong><span class="text-neutral-400"> ê¢â¬â quieres lo valioso, no el volumen.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">El chunking + la sêÂ­ntesis son el RAG perezoso</strong><span class="text-neutral-400"> ê¢â¬â bloques de ~10k tokens, un prompt que extrae solo lo esencial.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Gemini 2.5 Flash lo hace por unos centavos</strong><span class="text-neutral-400"> ê¢â¬â contexto enorme, retry, reanudaciêÂ³n.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">El resultado es 1 pêÂ¡gina reutilizable</strong><span class="text-neutral-400"> ê¢â¬â lista para alimentar a Claude Code.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">El PDF completo excede el contexto</strong><span class="text-neutral-400"> — quieres lo valioso, no el volumen.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">El chunking + la síntesis son el RAG perezoso</strong><span class="text-neutral-400"> — bloques de ~10k tokens, un prompt que extrae solo lo esencial.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Gemini 2.5 Flash lo hace por unos centavos</strong><span class="text-neutral-400"> — contexto enorme, retry, reanudación.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">El resultado es 1 página reutilizable</strong><span class="text-neutral-400"> — lista para alimentar a Claude Code.</span></div></div>
 </div>
 <div class="bg-dark-900/50 rounded-lg p-6 border border-primary/30 mb-8">
-<h3 class="font-bold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> MisiêÂ³n 2.2 ê¢â¬â Tu primer cheat sheet</h3>
-<p class="text-neutral-300 text-sm mb-3">Toma 1 PDF de consultorêÂ­a (una guêÂ­a gratuita de McKinsey, BCG, KPMG, Google Cloudê¢â¬Â¦) y conviêÂ©rtelo en una hoja de trucos de 1 pêÂ¡gina:</p>
+<h3 class="font-bold text-primary mb-2 flex items-center"><span class="mr-2">🎯</span> Misión 2.2 — Tu primer cheat sheet</h3>
+<p class="text-neutral-300 text-sm mb-3">Toma 1 PDF de consultoría (una guía gratuita de McKinsey, BCG, KPMG, Google Cloud…) y conviértelo en una hoja de trucos de 1 página:</p>
 <ol class="space-y-2 text-neutral-300 text-sm list-decimal list-inside">
-<li>PêÂ­dele a Claude Code que ejecute el <code>pdf_to_cheatsheet.py</code> en êÂ©l (o aplicar el prompt de sêÂ­ntesis por bloques).</li>
-<li>Verifica: êÂ¿quedaron frameworks, nêÂºmeros e insights, sin buzzwords?</li>
+<li>Pídele a Claude Code que ejecute el <code>pdf_to_cheatsheet.py</code> en él (o aplicar el prompt de síntesis por bloques).</li>
+<li>Verifica: ¿quedaron frameworks, números e insights, sin buzzwords?</li>
 <li>Guardar como <code>fonte_TLDR.md</code> con encabezado (fuente + fecha).</li>
 </ol>
-<p class="text-neutral-400 text-xs mt-3"><strong>êâ°xito:</strong> 1 cheat sheet de 1 pêÂ¡gina generado. <strong>Lo que obtuviste:</strong> la primera pieza de tu base de conocimiento ê¢â¬â y la têÂ©cnica para destilar cualquier PDF de aquêÂ­ en adelante.</p>
+<p class="text-neutral-400 text-xs mt-3"><strong>Éxito:</strong> 1 cheat sheet de 1 página generado. <strong>Lo que obtuviste:</strong> la primera pieza de tu base de conocimiento — y la técnica para destilar cualquier PDF de aquí en adelante.</p>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Siguiente mêÂ³dulo:</h3>
-<p class="text-neutral-300">2.3 ê¢â¬â Tu cerebro de consultor (organizar varios cheat sheets en una base curada e inyectable)</p>
+<h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">2.3 — Tu cerebro de consultor (organizar varios cheat sheets en una base curada e inyectable)</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Volver a la ruta</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-3.html">Siguiente mêÂ³dulo ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Volver a la ruta</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-3.html">Siguiente módulo →</a>
 </div>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>FêÂ¡brica de EstratêÂ©gia de IA êÂ· MêÂ³dulo 2.2 êÂ· <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a></p>
+<p>Fábrica de Estratégia de IA · Módulo 2.2 · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-aiestrategia" target="_blank">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>

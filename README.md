@@ -59,14 +59,14 @@ aiestrategia/
 
 ## Créditos
 
-Curso da [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aiestrategia), baseado no projeto [ai-strategy-factory](https://github.com/linnoff88-dev/ai-strategy-factory). Construído com Claude Code. Diagramas via [Mermaid](https://mermaid.live) / [eraser.io](https://www.eraser.io/make/free-mermaid-diagram-maker).
+Curso da [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aiestrategia), baseado no projeto [ai-strategy-factory](https://github.com/linnoff88-dev/arckhe-ai-strategy-factory). Construído com Claude Code. Diagramas via [Mermaid](https://mermaid.live) / [eraser.io](https://www.eraser.io/make/free-mermaid-diagram-maker).
 
 Design no formato de cursos ARCKHÉ AI (dark premium, SVG inline, responsivo, dark/light).
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-aiestrategia/cursos/152-fabrica-de-estrategia-de-ia-vire-consultor-de-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-aiestrategia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-aiestrategia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-aiestrategia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-aiestrategia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-aiestrategia/)
 <!-- /arckhe-backlink:v1 -->
