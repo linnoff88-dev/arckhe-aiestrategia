@@ -6,7 +6,7 @@
 > Você constrói — com o Claude Code — uma máquina que pesquisa qualquer empresa e gera um pacote de consultoria completo (**19 entregáveis**), e aprende a se posicionar e vender como consultor.
 
 **▶ Acesse o curso:** https://linnoff88-dev.github.io/arckhe-aiestrategia/
-**Comunidade:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aiestrategia)
+**Comunidade:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aiestrategia/)
 
 ---
 
@@ -59,7 +59,7 @@ aiestrategia/
 
 ## Créditos
 
-Curso da [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aiestrategia), baseado no projeto [ai-strategy-factory](https://github.com/linnoff88-dev/arckhe-ai-strategy-factory). Construído com Claude Code. Diagramas via [Mermaid](https://mermaid.live) / [eraser.io](https://www.eraser.io/make/free-mermaid-diagram-maker).
+Curso da [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aiestrategia/), baseado no projeto [ai-strategy-factory](https://github.com/linnoff88-dev/arckhe-ai-strategy-factory). Construído com Claude Code. Diagramas via [Mermaid](https://mermaid.live) / [eraser.io](https://www.eraser.io/make/free-mermaid-diagram-maker).
 
 Design no formato de cursos ARCKHÉ AI (dark premium, SVG inline, responsivo, dark/light).
 
