@@ -2,7 +2,7 @@
 
 > **Spec / Blueprint** — fonte única de verdade para o build.
 > **Data:** 2026-06-14 · **Formato:** ARCKHÉ AI (skill `formato-curso`) · **Idioma:** PT-BR
-> **Repo:** `linnoff88-dev/aiestrategia` → `https://linnoff88-dev.github.io/arckhe-aiestrategia/ · **Portal:** ARCKHÉ AI
+> **Repo:** `linnoff88-dev/aiestrategia` → `https://linnoff88-dev.github.io/arckhe-aiestrategia/` · **Portal:** https://linnoff88-dev.github.io/arckhe-aiestrategia/arckhe-aiestrategia
 
 ---
 
@@ -40,7 +40,7 @@ Cada trilha é um **nível** com badge. O index (landing) mostra a progressão.
 | 5. Consultor | 👑 | Da Fábrica ao Cliente | Teal (T5) |
 
 ### 4.2 Missões (exercícios)
-Cada módulo termina com uma **Missão**: tarefa curta com **vitória concreta** e um **artefato que o aluno leva**. Padrão de copy: "Ao fim você tem **X funcionando** e pode **cobrar Y por isso**." Sem coachzinho (regra de tom ARCKHÉ): motivação vem do **payoff concreto** e da **progressão de nível**, não de exclamação.
+Cada módulo termina com uma **Missão**: tarefa curta com **vitória concreta** e um **artefato que o aluno leva**. Padrão de copy: "Ao fim você tem **X funcionando** e pode **cobrar Y por isso**." Sem coachzinho (regra de tom ARCKHÉ AI): motivação vem do **payoff concreto** e da **progressão de nível**, não de exclamação.
 
 - Cada Missão: objetivo (1 frase) → passos (3-5) → critério de sucesso verificável → "o que você ganhou".
 - **Desafio relâmpago** opcional por trilha (mais difícil, marca de maestria).
@@ -52,7 +52,7 @@ Pasta `recursos/` no repo, com skills, agentes, prompts e templates prontos para
 - **Dentro das páginas:** cada módulo de conteúdo tem ≥1 **SVG futurista inline** (regra `formato-curso` #17) na cor da trilha + ciano.
 - **Como conteúdo ensinado:** Mermaid (estado atual vs futuro), com `recursos/diagramas/` e ponteiros para **eraser.io** e a skill `beautiful-mermaid`.
 
-### 4.5 Tom de voz (ARCKHÉ)
+### 4.5 Tom de voz (ARCKHÉ AI)
 Direto, brasileiro ("você"), concreto (números, R$, %), sóbrio. Parágrafos de 3-4 linhas. Sem floreio, sem "vamos juntos".
 
 ## 5. Estrutura completa (5 trilhas · 16 módulos · 6 tópicos cada)
@@ -236,18 +236,18 @@ recursos/
 
 ## 7. Identidade visual
 
-- **Emoji do curso:** ê°Å¸ÂÂ­
+- **Emoji do curso:** 🏭
 - **Nome:** "Fábrica de Estratégia de IA — Vire Consultor de IA"
-- **Cores por trilha:** T1 Emerald, T2 Blue, T3 Purple, T4 Amber, T5 Teal (sequência cromática ARCKHÉ).
-- **Estética:** dark premium, Tailwind via CDN, Inter, SVG inline futurista, light mode obrigatório. Zero imagens raster nas páginas (PNG opcional via ARCKHÉimg só como extra decorativo — não substitui SVG).
+- **Cores por trilha:** T1 Emerald, T2 Blue, T3 Purple, T4 Amber, T5 Teal (sequência cromática ARCKHÉ AI).
+- **Estética:** dark premium, Tailwind via CDN, Inter, SVG inline futurista, light mode obrigatório. Zero imagens raster nas páginas (PNG opcional via inemaimg só como extra decorativo — não substitui SVG).
 
 ## 8. Plano de publicação
 
 1. **Git:** `git init` em `/home/nmaldaner/projetos/aiestrategia`, `.gitignore` (ignora `_reference/`, `docs/fontes/`, `venv`), commits incrementais.
 2. **Repo remoto:** criar `linnoff88-dev/aiestrategia` (público) via `gh`, push `main`.
-3. **GitHub Pages:** habilitar Pages na branch `main` (root). Adicionar `.nojekyll`. URL `https://linnoff88-dev.github.io/arckhe-aiestrategia/
-4. **Portal ARCKHÉ AI** (`/home/nmaldaner/projetos/portal`):
-   - `src/data/courses.ts` → `platformsData` (ordem alfabética, id = max+1): title "Fábrica de Estratégia de IA — Vire Consultor de IA", icon ê°Å¸ÂÂ­, tags ['IA','Consultoria','Claude Code','Estratégia'], url Pages.
+3. **GitHub Pages:** habilitar Pages na branch `main` (root). Adicionar `.nojekyll`. URL `https://linnoff88-dev.github.io/arckhe-aiestrategia/`.
+4. **Portal https://linnoff88-dev.github.io/arckhe-aiestrategia/arckhe-aiestrategia** (`/home/nmaldaner/projetos/portal`):
+   - `src/data/courses.ts` → `platformsData` (ordem alfabética, id = max+1): title "Fábrica de Estratégia de IA — Vire Consultor de IA", icon 🏭, tags ['IA','Consultoria','Claude Code','Estratégia'], url Pages.
    - `updatesData` (topo): `{ date:'2026-06-14', title:'…', type:'novo', url:… }`.
    - Trilha hardcoded em `Portal.tsx`/`PortalV2.tsx`: só se encaixar numa trilha existente; senão, standalone.
    - Commit + push (Vercel faz deploy).
@@ -261,7 +261,7 @@ Por página (ver `CHECKLIST_REVISAO.md` + 17 erros críticos):
 - [ ] Index de trilha: header + stats(4) + **Mapa da trilha** + "Conteudo detalhado" + cards de módulo (cada um com 6-8 tópicos accordion de 3 seções + "Ver em Modal" iframe + "Ver Completo").
 - [ ] Módulo: breadcrumb + header stats(4) + 6-8 seções variadas (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, code box quando útil) + ≥1 SVG futurista + Resumo final + Missão.
 - [ ] Hero SVG no index de cada trilha.
-- [ ] Tom ARCKHÉ; missões com payoff concreto.
+- [ ] Tom ARCKHÉ AI; missões com payoff concreto.
 
 **Ordem de build:** (a) scaffold + git; (b) golden reference: `index.html` + `curso/index.html` + `curso/trilha1/index.html` + `curso/trilha1/modulo-1-1.html`; (c) fan-out por trilha (subagentes seguindo golden + este spec); (d) `recursos/`; (e) auditoria `revisar-curso` + fix; (f) publicação.
 
